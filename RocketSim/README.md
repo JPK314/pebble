@@ -1,0 +1,1 @@
+A custom version of the RocketSim bindings created by mtheall [here](https://github.com/mtheall/RocketSim/) with changes to support the 2x map I am using to train. You can install this using `uv pip install ./RocketSim`.
