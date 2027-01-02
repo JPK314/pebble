@@ -1,3 +1,0 @@
-from rlgym.rocket_league.done_conditions import NoTouchTimeoutCondition
-
-pebble_truncation_condition = NoTouchTimeoutCondition(timeout_seconds=20)
