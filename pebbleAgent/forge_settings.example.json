@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "agentName": "pebble",
+  "globals": {
+    "_comment": "Settings that apply to the whole queue.",
+    "metricsEnabled": false,
+    "render": false
+  },
+  "stages": [
+    {
+      "_comment": "Train basic-score from scratch to 1B total timesteps.",
+      "stageName": "pebble-basic-score",
+      "targetTotalTimesteps": 1000000000,
+      "keepRunId": false,
+      "versionIncrement": "minor",
+      "versionOverride": null,
+      "versionNotes": "Initial training.",
+      "staticOpponentsEnabled": false,
+      "bootstrap": {
+        "mode": "new",
+        "sourceStage": null,
+        "sourceVersionId": null,
+        "selectedExistingVersionId": null
+      },
+      "createdSegmentId": ""
+    }
+  ]
+}
